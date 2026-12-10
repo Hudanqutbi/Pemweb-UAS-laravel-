@@ -32,3 +32,5 @@ Route::get('/paket/{id}', [BundleController::class, 'show']);
 // PESANAN
 Route::get('/pesanan', [PesananController::class, 'index']);
 Route::get('/pesanan/{id}', [PesananController::class, 'show']);
+// CHECKOUT
+Route::post('/checkout', [PesananController::class, 'checkout']);
